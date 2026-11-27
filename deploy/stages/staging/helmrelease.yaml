@@ -51,7 +51,9 @@ spec:
         tag: latest
     health-notification-service:
       image:
-        tag: latest
+        tag: v1
+        env:
+          FEATURE_LIVE_TREND: "true"
     statistics-service:
       image:
         tag: v2
