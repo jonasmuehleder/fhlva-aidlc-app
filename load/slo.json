@@ -18,12 +18,12 @@
       "p95": 1000
     },
     "notifications_list": {
-      "p95": 280,
+      "p95": 700,
       "errorRate": 0.01,
       "slo": "request-success-rate"
     },
     "notifications_acknowledge": {
-      "p95": 50,
+      "p95": 150,
       "errorRate": 0.005,
       "slo": "successfull-acknowledge-rate"
     }

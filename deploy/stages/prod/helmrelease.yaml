@@ -54,7 +54,7 @@ spec:
         tag: latest
       canary:
         enabled: true
-        tag: v4
+        tag: v5
         replicas: 1
         env:
           FEATURE_LIVE_WARNINGS: "true"
